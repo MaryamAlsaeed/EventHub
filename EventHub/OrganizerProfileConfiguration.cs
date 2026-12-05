@@ -24,6 +24,7 @@ namespace EventHub
              .HasForeignKey<OrganizerProfile>(p => p.OrganizerId)
              .IsRequired()
              .OnDelete(DeleteBehavior.Cascade);
+            // 
         }
     }
 }
