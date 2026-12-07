@@ -1,10 +1,11 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
+using EventHub.Models;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
-namespace EventHub
+namespace EventHub.Configuration
 {
     internal class OrganizerProfileConfiguration : IEntityTypeConfiguration<OrganizerProfile>
     {

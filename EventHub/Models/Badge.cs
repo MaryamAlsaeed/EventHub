@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace EventHub
+namespace EventHub.Models
 {
     internal class Badge
     {
